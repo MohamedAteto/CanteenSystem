@@ -1,0 +1,42 @@
+﻿<!-- Views/Staff/Edit.cshtml -->
+@model CanteenSystem.ViewModel.StaffVM
+
+@{
+    ViewData["Title"] = "Edit Staff";
+}
+
+<h2>Edit Staff</h2>
+
+<form asp-action="Edit" method="post">
+
+    <input type="hidden" asp-for="StaffId" />
+
+    <div class="mb-3">
+        <label asp-for="Name"></label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="JobTitle"></label>
+        <input asp-for="JobTitle" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="PhoneNumber"></label>
+        <input asp-for="PhoneNumber" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Status"></label>
+        <input asp-for="Status" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="CreatedByUserId">Created By</label>
+        <select asp-for="CreatedByUserId" asp-items="Model.Users" class="form-select"></select>
+    </div>
+
+    <button type="submit" class="btn btn-warning">Update</button>
+    <a asp-action="Index" class="btn btn-secondary">Back</a>
+
+</form>
