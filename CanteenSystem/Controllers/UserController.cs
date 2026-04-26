@@ -12,6 +12,12 @@ namespace CanteenSystem.Controllers
             this.repo = repo;
         }
 
+
+
+
+
+
+
         public IActionResult Index(string Role)
         {
             var item = repo.GetAll();
